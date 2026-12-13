@@ -1,0 +1,10 @@
+{
+  "name": "coding-sound",
+  "version": "0.1.0",
+  "description": "Windows 原型 · 用随机合成音提示 Codex 工作、回答和任务结束。",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Coding Sound",
+    "shortDescription": "可调节的随机任务提示音"
+  }
+}
